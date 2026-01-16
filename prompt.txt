@@ -1,0 +1,2 @@
+Implement TODO in sources/simple_cordic.sv.
+See docs/Specification.md for details.
